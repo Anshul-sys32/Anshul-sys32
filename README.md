@@ -10,6 +10,9 @@
   <a href="https://github.com/Anshul-sys32">
     <img src="https://img.shields.io/badge/GitHub-Anshul--sys32-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
+  <a href="https://support.anshulchauhan405405.workers.dev/">
+    <img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-Support%20my%20work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee (test mode)" />
+  </a>
   <a href="mailto:anshulchauhan405405@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>

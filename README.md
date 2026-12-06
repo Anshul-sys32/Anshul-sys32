@@ -125,3 +125,7 @@ I'm interested in software development, collaborative projects, and opportunitie
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1d4ed8,100:0f172a&height=100&section=footer" width="100%" />
 </div>
+
+## Support the developer
+
+[☕ Buy me a coffee](https://support.anshulchauhan405405.workers.dev/) — optional support for Anshul Chauhan's development work across all projects. The contribution page is currently in test mode; real payments are not yet enabled.
